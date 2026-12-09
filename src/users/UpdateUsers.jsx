@@ -38,7 +38,7 @@ const UpdateUsers = () => {
 
   return (
     <div className='m-auto mt-10 shadow-xl/30 border-2 rounded-2xl text-center w-xl pb-5'>
-      <h1 className='text-3xl font-bold'>Registration Page</h1>
+      <h1 className='text-3xl font-bold'>Edit User Page</h1>
 
       <form onSubmit={handleSubmit(formSbmt)} className="m-10">
         <label > Name : </label><input type="text" className="border-2 rounded m-2" {...register(
@@ -70,7 +70,7 @@ const UpdateUsers = () => {
 
 
         <div className='flex justify-evenly'>
-          <button type='submit' className='bg-blue-400 rounded-md p-1 border shadow-lg shadow-gray-500 w-40'>Submit</button>
+          <button type='submit' className='bg-blue-400 rounded-md p-1 border shadow-lg shadow-gray-500 w-40 cursor-pointer'>Submit</button>
           <Link to="/" className='bg-red-400 rounded-md p-1 border shadow-lg shadow-gray-500 w-40' >Cancel</Link>
         </div>
       </form>
