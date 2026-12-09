@@ -55,7 +55,7 @@ const AddUsers = () => {
 
 
         <div className='flex justify-evenly'>
-          <button type='submit' className='bg-blue-400 rounded-md p-1 border shadow-lg shadow-gray-500 w-40'>Submit</button>
+          <button type='submit' className='bg-blue-400 rounded-md p-1 border shadow-lg shadow-gray-500 w-40 cursor-pointer'>Submit</button>
           <Link to="/" className='bg-red-400 rounded-md p-1 border shadow-lg shadow-gray-500 w-40' >Cancel</Link>
         </div>
       </form>
